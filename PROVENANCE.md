@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.0
+## Finished programs, version 0.1.1
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `army-men-rts-gare5h-linux-x86_64.run` | `ea17bb1a4936fb158782f5fb1912fbc29a832a0e91910b48a120948516ffe1f1` |
-| Windows x64 | `army-men-rts-gare5h-windows-x86_64.exe` | `adb40609f6eca4cee63df720319a50fd522a762fc0e5000b5808b3b0602ffecb` |
-| Android arm64 | `army-men-rts-gare5h-android-arm64.apk` | `0273fa785f1723f6a74e5150a042ef6138522208acbcaa93dd38b58f99e8336f` |
+| Linux x86-64 | `army-men-rts-gare5h-linux-x86_64.run` | `874455f20f23452be517689f2fb5b6617f6b59aa92898182b936f5742981e2c7` |
+| Windows x64 | `army-men-rts-gare5h-windows-x86_64.exe` | `6f278ea5af7af2068cf3ecd94edddfc35589740b1b96743c01642cad3039ec3e` |
+| Android arm64 | `army-men-rts-gare5h-android-arm64.apk` | `5a04caef83c142fb202a92466cc115bd7f87ab3fb48a0fd440ce67e7053a39d4` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
