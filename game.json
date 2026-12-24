@@ -1,0 +1,26 @@
+{
+  "title": "Army Men : RTS",
+  "slug": "army-men-rts-gare5h",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.armymenrts",
+  "games": [
+    {
+      "id": "GARE5H",
+      "title": "Army Men : RTS",
+      "console": "gc",
+      "main_dol_sha256": "e6d2cdf337b09ae067c679df788c8850eba8b1a934bc57d3f0c91db1c0ece7db",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
