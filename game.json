@@ -1,7 +1,7 @@
 {
   "title": "Army Men : RTS",
   "slug": "army-men-rts-gare5h",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "android_package": "org.nimbusrecomp.armymenrts",
   "games": [
     {
