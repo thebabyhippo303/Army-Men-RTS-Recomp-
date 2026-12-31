@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.2
+## Finished programs, version 0.1.3
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `army-men-rts-gare5h-linux-x86_64.run` | `96afc53349a8ad4d79c5b8fafd74ba7ca0ce2ca7865c17fab4b8f4684580bb15` |
-| Windows x64 | `army-men-rts-gare5h-windows-x86_64.exe` | `590b4e060197b64e068ca8b94c81798adba4b72faa4553c42fda3297cf1dd1d4` |
-| Android arm64 | `army-men-rts-gare5h-android-arm64.apk` | `45b69bac9fc4e44a39f26254de120cffaf12a0834ee78b780f86ae27d7b53730` |
+| Linux x86-64 | `army-men-rts-gare5h-linux-x86_64.run` | `505e259b83d6cf0b5602ceec298a49b8419b968b5fd9de21ecd7a9320dde1a10` |
+| Windows x64 | `army-men-rts-gare5h-windows-x86_64.exe` | `7b82f773da114a0863ebe5434313f2d1b76f1bc924d17410375d13fd10143932` |
+| Android arm64 | `army-men-rts-gare5h-android-arm64.apk` | `5f4e590ffba79a6b40dd2fff7e7cb0e0ab7a2a4f6b3106652aa8b34e84221148` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
@@ -20,8 +20,8 @@ These record how the programs were made. They don't say how far the game has bee
 
 | Part | Source | Revision |
 | :--- | :--- | :--- |
-| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `5edcd97a8040bb4d02544514998df20b15785244` |
-| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.24` |
+| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `6d4b5437bf5b5f779dc0931b54af9e8170af176b` |
+| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.26` |
 | Lifter | https://github.com/thebabyhippo303/Nimbus-Lifter | `66c75eb4c045be1be1324e05ce33ac24fa9ce8c0` |
 | SDL 3.4.10 | https://github.com/libsdl-org/SDL | `12b34280415ec8418c864408b93d008a20a6530687ee613d60bfbd20411f2785` (archive SHA-256) |
 
